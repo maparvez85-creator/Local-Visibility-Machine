@@ -1,0 +1,8 @@
+{
+  "name": "Local Visibility Machine",
+  "description": "An AI-powered toolkit for local businesses to enhance their online presence. Generate geo-targeted video scripts, create stunning visuals with Imagen & Veo, analyze content, and leverage Google Search and Maps grounding to dominate local search rankings.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ]
+}
